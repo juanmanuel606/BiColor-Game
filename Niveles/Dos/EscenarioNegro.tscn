@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://32xfwqbwfm1c"]
+
+[ext_resource type="Texture2D" uid="uid://dtmadmhdcdhfx" path="res://sprites/SpriteSheetChar.png" id="1_sa5gc"]
+[ext_resource type="PackedScene" uid="uid://b7kb74j7q2hwh" path="res://plataformas/plataforma_negra.tscn" id="2_f35qx"]
+
+[node name="EscenarioNegro" type="Node2D" unique_id=1869565409]
+
+[node name="background" type="Sprite2D" parent="." unique_id=829424697]
+position = Vector2(574, 324)
+scale = Vector2(7.68, 4.307)
+texture = ExtResource("1_sa5gc")
+
+[node name="PlataformaNegra" parent="." unique_id=1660355915 instance=ExtResource("2_f35qx")]
+position = Vector2(357, 443)
+
+[node name="PlataformaNegra2" parent="." unique_id=279380237 instance=ExtResource("2_f35qx")]
+position = Vector2(435, 233)
+
+[node name="PlataformaNegra3" parent="." unique_id=348940152 instance=ExtResource("2_f35qx")]
+position = Vector2(361, 95)
+
+[node name="PlataformaNegra4" parent="." unique_id=1757085728 instance=ExtResource("2_f35qx")]
+position = Vector2(829, 143)
+
+[node name="PlataformaNegra5" parent="." unique_id=308213307 instance=ExtResource("2_f35qx")]
+position = Vector2(1044, 171)
+scale = Vector2(1.25, 1.25)

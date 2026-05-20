@@ -1,0 +1,37 @@
+[gd_scene load_steps=3 format=3 uid="uid://c4rkq64yj4vfy"]
+
+[ext_resource type="Texture2D" uid="uid://e6lbs4wr470n" path="res://sprites/SpriteSheetWhiteBackground.png" id="1_pnv7q"]
+[ext_resource type="PackedScene" uid="uid://p5m33ae6apbj" path="res://plataformas/plataforma_blanca.tscn" id="2_a4oh8"]
+
+[node name="EscenarioBlanco" type="Node2D"]
+
+[node name="background" type="Sprite2D" parent="."]
+position = Vector2(574, 324)
+scale = Vector2(7.68, 4.30667)
+texture = ExtResource("1_pnv7q")
+
+[node name="PlataformaBlanca" parent="." instance=ExtResource("2_a4oh8")]
+position = Vector2(174, 456)
+scale = Vector2(2, 2)
+
+[node name="PlataformaBlanca2" parent="." instance=ExtResource("2_a4oh8")]
+position = Vector2(963, 200)
+scale = Vector2(1.25, 1.25)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(576, 323)
+
+[node name="PlataformaBlanca3" parent="." instance=ExtResource("2_a4oh8")]
+position = Vector2(484, 188)
+
+[node name="PlataformaBlanca4" parent="." instance=ExtResource("2_a4oh8")]
+position = Vector2(417, 385)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+modulate = Color(0, 0, 0, 1)
+offset_left = 52.0
+offset_top = 42.0
+offset_right = 663.0
+offset_bottom = 117.0
+theme_override_font_sizes/normal_font_size = 30
+text = "Pulsa E para cambiar entre dimensiones"

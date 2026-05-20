@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bk1rmej5c1awr"]
+
+[ext_resource type="Texture2D" uid="uid://gw5erh5mg8hc" path="res://sprites/SpriteSheetDoor.png" id="1_04pri"]
+[ext_resource type="Script" uid="uid://bxwrpgbbmnotq" path="res://plataformas/puerta.gd" id="1_u2hyr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uued5"]
+size = Vector2(113, 136)
+
+[node name="PuertaNivel" type="Node2D" unique_id=1563862741]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1554139733]
+script = ExtResource("1_u2hyr")
+
+[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=1857521771]
+position = Vector2(1, -8)
+texture = ExtResource("1_04pri")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1796922101]
+position = Vector2(-0.5, -1)
+shape = SubResource("RectangleShape2D_uued5")

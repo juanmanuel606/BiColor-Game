@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://chpcr1w1me773"]
+
+[ext_resource type="Script" uid="uid://bsath3pr1vrqn" path="res://jugador.gd" id="1_v1h6a"]
+[ext_resource type="SpriteFrames" uid="uid://bw73ysjx7di6y" path="res://frames jugador/jugadorW.tres" id="2_ucnt4"]
+[ext_resource type="SpriteFrames" uid="uid://evns50ydkf7x" path="res://frames jugador/jugadorB.tres" id="3_w2bje"]
+[ext_resource type="AudioStream" uid="uid://dv5i5p4ccfax2" path="res://sounds and music/BiColorCharFloating.wav" id="4_pclxs"]
+[ext_resource type="AudioStream" uid="uid://c3jgtifcb24sl" path="res://sounds and music/BiColorJump.wav" id="5_pclxs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_khis8"]
+size = Vector2(58, 57)
+
+[node name="Jugador" type="CharacterBody2D" unique_id=173163511]
+script = ExtResource("1_v1h6a")
+
+[node name="spriteW" type="AnimatedSprite2D" parent="." unique_id=1412840127]
+sprite_frames = ExtResource("2_ucnt4")
+animation = &"idle"
+
+[node name="spriteB" type="AnimatedSprite2D" parent="." unique_id=1628802286]
+sprite_frames = ExtResource("3_w2bje")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=493801609]
+position = Vector2(-3, 0)
+shape = SubResource("RectangleShape2D_khis8")
+
+[node name="Run" type="AudioStreamPlayer2D" parent="." unique_id=1572038932]
+stream = ExtResource("4_pclxs")
+volume_db = -20.0
+pitch_scale = 5.0
+
+[node name="Jump" type="AudioStreamPlayer2D" parent="." unique_id=839413837]
+stream = ExtResource("5_pclxs")
+volume_db = 1.0
+pitch_scale = 1.5

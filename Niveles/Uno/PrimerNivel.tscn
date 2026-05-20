@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://ch5gkw1dhgiip"]
+
+[ext_resource type="Script" uid="uid://bogwh0vbj63a0" path="res://Niveles/Uno/primer_nivel.gd" id="1_vacu8"]
+[ext_resource type="PackedScene" uid="uid://chpcr1w1me773" path="res://Jugador.tscn" id="2_bhn0p"]
+[ext_resource type="PackedScene" uid="uid://ccka1b358ol3r" path="res://Niveles/Uno/EscenarioNegro.tscn" id="2_c46oh"]
+[ext_resource type="PackedScene" uid="uid://c4rkq64yj4vfy" path="res://Niveles/Uno/EscenarioBlanco.tscn" id="3_2ngqb"]
+[ext_resource type="PackedScene" uid="uid://bk1rmej5c1awr" path="res://plataformas/PuertaNivel.tscn" id="3_hrps5"]
+[ext_resource type="PackedScene" uid="uid://dbkn4hoi7tu7q" path="res://plataformas/zona_muerte.tscn" id="6_2ngqb"]
+
+[node name="PrimerNivel" type="Node2D" unique_id=1723463148]
+script = ExtResource("1_vacu8")
+
+[node name="EscenarioBlanco" parent="." unique_id=308643768 instance=ExtResource("3_2ngqb")]
+
+[node name="EscenarioNegro" parent="." unique_id=1289701470 instance=ExtResource("2_c46oh")]
+
+[node name="PuertaNivel" parent="." unique_id=1563862741 instance=ExtResource("3_hrps5")]
+position = Vector2(966, 113)
+
+[node name="Jugador" parent="." unique_id=964971362 instance=ExtResource("2_bhn0p")]
+position = Vector2(129, 359)
+
+[node name="ZonaMuerte" parent="." unique_id=1667565268 instance=ExtResource("6_2ngqb")]
+position = Vector2(574, 738)

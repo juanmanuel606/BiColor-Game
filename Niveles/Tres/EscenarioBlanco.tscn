@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dn6a8pxr3hy5d"]
+
+[ext_resource type="Texture2D" uid="uid://e6lbs4wr470n" path="res://sprites/SpriteSheetWhiteBackground.png" id="1_7gf3j"]
+[ext_resource type="PackedScene" uid="uid://p5m33ae6apbj" path="res://plataformas/plataforma_blanca.tscn" id="2_gy3q2"]
+
+[node name="EscenarioBlanco" type="Node2D" unique_id=1984802152]
+
+[node name="background" type="Sprite2D" parent="." unique_id=420118003]
+position = Vector2(574, 324)
+scale = Vector2(7.68, 4.30667)
+texture = ExtResource("1_7gf3j")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=530866435]
+position = Vector2(576, 323)
+
+[node name="PlataformaBlanca" parent="." unique_id=1225699383 instance=ExtResource("2_gy3q2")]
+position = Vector2(115.00001, 589)
+scale = Vector2(1.25, 1.25)
+
+[node name="PlataformaBlanca2" parent="." unique_id=952050848 instance=ExtResource("2_gy3q2")]
+position = Vector2(497, 408)
+
+[node name="PlataformaBlanca3" parent="." unique_id=1096634771 instance=ExtResource("2_gy3q2")]
+position = Vector2(1024, 572)
+scale = Vector2(1.25, 1.25)
+
+[node name="PlataformaBlanca4" parent="." unique_id=768036073 instance=ExtResource("2_gy3q2")]
+position = Vector2(90, 162)
+
+[node name="PlataformaBlanca5" parent="." unique_id=323167407 instance=ExtResource("2_gy3q2")]
+position = Vector2(622, 59)
+
+[node name="PlataformaBlanca6" parent="." unique_id=441892978 instance=ExtResource("2_gy3q2")]
+position = Vector2(985, 336)

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dtluv32m1opk8"
+path="res://.godot/imported/BiColorPortal.wav-ec83c28c26410fe53736c6226d796757.sample"
+
+[deps]
+
+source_file="res://sounds and music/BiColorPortal.wav"
+dest_files=["res://.godot/imported/BiColorPortal.wav-ec83c28c26410fe53736c6226d796757.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

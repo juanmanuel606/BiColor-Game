@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://b7kb74j7q2hwh"]
+
+[ext_resource type="Texture2D" uid="uid://pn6yg4y5h5i6" path="res://sprites/SpriteSheetPlatforms.png" id="1_830vo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mvc68"]
+size = Vector2(130, 34)
+
+[node name="PlataformaNegra" type="Node2D"]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+shape = SubResource("RectangleShape2D_mvc68")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]
+texture = ExtResource("1_830vo")
+region_enabled = true
+region_rect = Rect2(8.55014, 101.541, 129.684, 33.6445)

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dbkn4hoi7tu7q"]
+
+[ext_resource type="Script" uid="uid://bv7cxmxai3o7n" path="res://plataformas/zona_muerte.gd" id="1_wrh6q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d6oic"]
+size = Vector2(1149.5, 190)
+
+[node name="ZonaMuerte" type="Area2D" unique_id=1667565268]
+script = ExtResource("1_wrh6q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=615297203]
+shape = SubResource("RectangleShape2D_d6oic")

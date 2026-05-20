@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b75v38jrlgy3e"]
+
+[ext_resource type="Script" uid="uid://tt8g04wpg7cb" path="res://game.gd" id="1_g3dr0"]
+[ext_resource type="AudioStream" uid="uid://bbx2344ks5cse" path="res://sounds and music/BiColorChangeScenary.wav" id="2_gvuhb"]
+[ext_resource type="AudioStream" uid="uid://dt25focn15n82" path="res://sounds and music/BiColorBackgroundMusic.mp3" id="3_n74ki"]
+[ext_resource type="AudioStream" uid="uid://dtluv32m1opk8" path="res://sounds and music/BiColorPortal.wav" id="4_ipdbw"]
+
+[node name="Juego" type="Node2D" unique_id=581663541]
+script = ExtResource("1_g3dr0")
+
+[node name="ContenedorNivel" type="Node2D" parent="." unique_id=1398060589]
+
+[node name="CambiarDimension" type="AudioStreamPlayer2D" parent="." unique_id=276407164]
+stream = ExtResource("2_gvuhb")
+
+[node name="MusicaFondo" type="AudioStreamPlayer2D" parent="." unique_id=2052573659]
+stream = ExtResource("3_n74ki")
+volume_db = -5.0
+parameters/looping = true
+
+[node name="CambiarNivel" type="AudioStreamPlayer2D" parent="." unique_id=513241659]
+stream = ExtResource("4_ipdbw")
+volume_db = -5.0
