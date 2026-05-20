@@ -10,12 +10,22 @@
 [node name="PrimerNivel" type="Node2D" unique_id=1723463148]
 script = ExtResource("1_vacu8")
 
-[node name="EscenarioBlanco" parent="." unique_id=308643768 instance=ExtResource("3_2ngqb")]
-
 [node name="EscenarioNegro" parent="." unique_id=1289701470 instance=ExtResource("2_c46oh")]
+
+[node name="EscenarioBlanco" parent="." unique_id=308643768 instance=ExtResource("3_2ngqb")]
 
 [node name="PuertaNivel" parent="." unique_id=1563862741 instance=ExtResource("3_hrps5")]
 position = Vector2(966, 113)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=330420918]
+
+[node name="PuntosLabel" type="Label" parent="CanvasLayer" unique_id=998219177]
+offset_left = 41.0
+offset_top = 19.0
+offset_right = 345.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0, 0.8153955, 0.8153955, 1)
+theme_override_font_sizes/font_size = 30
 
 [node name="Jugador" parent="." unique_id=964971362 instance=ExtResource("2_bhn0p")]
 position = Vector2(129, 359)

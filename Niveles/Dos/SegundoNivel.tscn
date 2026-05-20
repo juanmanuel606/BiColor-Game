@@ -16,6 +16,16 @@ visible = false
 [node name="PuertaNivel" parent="." unique_id=1563862741 instance=ExtResource("4_hm4ut")]
 position = Vector2(1044, 85)
 
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2137445478]
+
+[node name="PuntosLabel" type="Label" parent="CanvasLayer" unique_id=769709528]
+offset_left = 41.0
+offset_top = 19.0
+offset_right = 345.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0, 0.8153955, 0.8153955, 1)
+theme_override_font_sizes/font_size = 30
+
 [node name="Jugador" parent="." unique_id=173163511 instance=ExtResource("3_ybqvf")]
 position = Vector2(103, 300)
 

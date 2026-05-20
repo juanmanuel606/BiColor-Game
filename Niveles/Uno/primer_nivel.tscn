@@ -1,6 +1,0 @@
-[gd_scene load_steps=2 format=3 uid="uid://b0rdvbl7jcdko"]
-
-[ext_resource type="Script" uid="uid://bogwh0vbj63a0" path="res://Niveles/Uno/primer_nivel.gd" id="1_mgnby"]
-
-[node name="PrimerNivel" type="Node2D"]
-script = ExtResource("1_mgnby")

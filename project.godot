@@ -19,6 +19,10 @@ run/main_scene="uid://b75v38jrlgy3e"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+puntuacion="*uid://cvxmn0my0ne8n"
+
 [input]
 
 cambiar_dimension={

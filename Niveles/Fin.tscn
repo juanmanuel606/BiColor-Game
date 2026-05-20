@@ -17,22 +17,31 @@ script = ExtResource("1_bfn8c")
 
 [node name="Agradecimiento" type="Label" parent="." unique_id=604831106]
 layout_mode = 0
-offset_left = 133.0
-offset_top = 121.0
-offset_right = 1013.0
-offset_bottom = 258.0
+offset_left = 6.0
+offset_top = 11.0
+offset_right = 1155.0
+offset_bottom = 148.0
 scale = Vector2(1, 0.96)
 theme_override_font_sizes/font_size = 100
 text = "¡Gracias por jugar!"
+horizontal_alignment = 1
 
 [node name="BotonSalir" type="Button" parent="." unique_id=1268989635]
 layout_mode = 0
-offset_left = 491.0
-offset_top = 394.99997
-offset_right = 597.1407
-offset_bottom = 428.32135
+offset_left = 490.99997
+offset_top = 525.0
+offset_right = 597.1406
+offset_bottom = 575.0
 scale = Vector2(2.3247402, 2.1402633)
 pivot_offset = Vector2(29.250584, 28.9684)
 theme_override_colors/font_color = Color(0.86332756, 0.87549806, 0.89742327, 1)
 theme_override_font_sizes/font_size = 30
 text = "Salir"
+
+[node name="LabelResultados" type="Label" parent="." unique_id=533422598]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 198.0
+offset_right = 1156.0
+offset_bottom = 471.0
+horizontal_alignment = 1
