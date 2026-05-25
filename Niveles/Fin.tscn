@@ -15,6 +15,14 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_bfn8c")
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1090892164]
+layout_mode = 0
+offset_left = -13.0
+offset_top = -7.0
+offset_right = 1161.0
+offset_bottom = 657.0
+color = Color(0, 0, 0, 1)
+
 [node name="Agradecimiento" type="Label" parent="." unique_id=604831106]
 layout_mode = 0
 offset_left = 6.0

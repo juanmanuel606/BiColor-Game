@@ -15,7 +15,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="Bicolor"
-run/main_scene="uid://b75v38jrlgy3e"
+run/main_scene="uid://bpqx1i4n3ubp2"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 

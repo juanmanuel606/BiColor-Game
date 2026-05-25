@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bpqx1i4n3ubp2"]
+
+[ext_resource type="Script" uid="uid://ci1hswjk4uwe" path="res://Niveles/inicio.gd" id="1_gwdlx"]
+
+[sub_resource type="SystemFont" id="SystemFont_ofmc3"]
+
+[node name="Inicio" type="Control" unique_id=659112073]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gwdlx")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=492353742]
+layout_mode = 0
+offset_left = -13.0
+offset_top = -7.0
+offset_right = 1161.0
+offset_bottom = 657.0
+
+[node name="Agradecimiento" type="Label" parent="." unique_id=413871253]
+layout_mode = 0
+offset_left = -10.0
+offset_top = 162.0
+offset_right = 1139.0
+offset_bottom = 299.0
+scale = Vector2(1, 0.96)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_ofmc3")
+theme_override_font_sizes/font_size = 100
+text = "BICOLOR"
+horizontal_alignment = 1
+
+[node name="BotonInicio" type="Button" parent="." unique_id=1791764506]
+layout_mode = 0
+offset_left = 490.99997
+offset_top = 525.0
+offset_right = 597.1406
+offset_bottom = 575.0
+scale = Vector2(2.3247402, 2.1402633)
+pivot_offset = Vector2(29.250584, 28.9684)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "Jugar"

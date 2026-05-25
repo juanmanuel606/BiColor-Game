@@ -83,7 +83,7 @@ func avanzar_nivel():
 	historial_puntos[indice_nivel_actual] = int(puntos_actuales)
 	indice_nivel_actual += 1
 	if indice_nivel_actual < niveles.size():
-		cargar_nivel(indice_nivel_actual)
+		call_deferred("cargar_nivel", indice_nivel_actual)
 		puntos_actuales = PUNTOS_MAXIMOS
 	elif indice_nivel_actual == niveles.size():
 		print("¡Te has pasado todos los niveles!")
